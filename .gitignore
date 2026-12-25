@@ -1,0 +1,50 @@
+
+# files when create build or exection
+bin/
+obj/
+out/
+*.dll
+*.exe
+*.app
+*.pdb
+*.cache
+*.log
+
+# user setting files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.dbmdl
+*.bak
+*.pid
+*.tmp
+
+# secrets
+.env
+.env.*
+!.env.example
+secrets.json
+*.PublishSettings
+appsettings.Development.json
+appsettings.*.local.json
+
+# packages
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+
+# not need file
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# others
+*.swp
+*.orig
+*.rej
+*.sqlmux
