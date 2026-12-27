@@ -1,6 +1,6 @@
 using Api.Domain.Users;
 
-namespace Api.Presentation.Users.Responses;
+namespace Api.Presentation.Features.Users;
 
 public sealed record UserResponse(long Id, string Name)
 {

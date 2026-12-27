@@ -1,10 +1,8 @@
 using Api.Application.Users;
 using Api.Application.Users.Command;
-using Api.Presentation.Users.Requests;
-using Api.Presentation.Users.Responses;
 using Microsoft.AspNetCore.Mvc;
 
-namespace Api.Presentation.Users;
+namespace Api.Presentation.Features.Users;
 
 [ApiController]
 [Route("api/users")]

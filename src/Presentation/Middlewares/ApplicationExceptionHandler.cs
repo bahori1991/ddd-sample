@@ -4,7 +4,7 @@ using Api.Domain.Users;
 using Microsoft.AspNetCore.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
 
-namespace Api.Presentation.Middleware;
+namespace Api.Presentation.Middlewares;
 
 public class ApplicationExceptionHandler : IExceptionHandler
 {

@@ -1,6 +1,6 @@
 using Api.Application;
 using Api.Infrastructure;
-using Api.Presentation.Middleware;
+using Api.Presentation.Middlewares;
 
 var builder = WebApplication.CreateBuilder(args);
 
