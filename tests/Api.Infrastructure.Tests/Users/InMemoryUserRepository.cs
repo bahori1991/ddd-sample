@@ -16,7 +16,7 @@ namespace Api.Infrastructure.Tests.Users
             CancellationToken cancellationToken = default
         )
         {
-            return Task.FromResult(_users.FirstOrDefault(u => u.Name == name));
+            return Task.FromResult(_users.FirstOrDefault(u => u.IsNameEqual(name)));
         }
 
         public Task SaveAsync(User user, CancellationToken cancellationToken = default)

@@ -13,10 +13,10 @@ namespace Api.Infrastructure.Persistence.Configurations
             b.Property(u => u.Id)
                 .HasConversion(id => id.Value, v => UserId.Create(v))
                 .UseIdentityByDefaultColumn();
-            b.Property(u => u.Name)
+            b.Property<UserName>("Name")
                 .HasConversion(n => n.Value, v => UserName.Create(v))
                 .HasMaxLength(100);
-            b.HasIndex(u => u.Name).IsUnique();
+            b.HasIndex("Name").IsUnique();
         }
     }
 }

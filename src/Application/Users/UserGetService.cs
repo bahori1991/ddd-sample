@@ -1,5 +1,4 @@
 using Api.Application.Users.Command;
-using Api.Application.Users.Dto;
 using Api.Domain.Users;
 
 namespace Api.Application.Users
@@ -18,7 +17,10 @@ namespace Api.Application.Users
                 return null;
             }
 
-            return new UserDto(user);
+            var builder = new UserDtoBuilder();
+            user.Notify(builder);
+
+            return builder.Build();
         }
     }
 }

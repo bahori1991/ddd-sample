@@ -1,5 +1,4 @@
 using Api.Application.Users.Command;
-using Api.Application.Users.Exceptions;
 using Api.Domain.Users;
 
 namespace Api.Application.Users
@@ -14,7 +13,7 @@ namespace Api.Application.Users
             var userName = UserName.Create(command.Name);
             var user = User.Create(userName);
 
-            if (await _userService.Exists(user))
+            if (await _userService.Exists(userName))
             {
                 throw new DuplicateUserNameException(userName);
             }

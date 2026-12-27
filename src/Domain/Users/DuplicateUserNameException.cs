@@ -1,6 +1,4 @@
-using Api.Domain.Users;
-
-namespace Api.Application.Users.Exceptions;
+namespace Api.Domain.Users;
 
 public class DuplicateUserNameException(UserName name)
     : Exception($"ユーザー名 '{name.Value}' は既に存在します")

@@ -1,4 +1,6 @@
 using Api.Application.Users.Exceptions;
+using Api.Domain.Circles;
+using Api.Domain.Users;
 using Microsoft.AspNetCore.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
 
@@ -17,6 +19,10 @@ public class ApplicationExceptionHandler : IExceptionHandler
             DuplicateUserNameException => (
                 StatusCodes.Status409Conflict,
                 "ユーザー名が重複しています"
+            ),
+            CircleMemberAlreadyExistsException => (
+                StatusCodes.Status409Conflict,
+                "サークルメンバーが既に登録されています"
             ),
             UserNotFoundException => (StatusCodes.Status404NotFound, "ユーザーが見つかりません"),
             ArgumentException => (StatusCodes.Status400BadRequest, "入力値が不正です"),

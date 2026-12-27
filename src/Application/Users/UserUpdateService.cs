@@ -22,14 +22,14 @@ namespace Api.Application.Users
             {
                 var newUserName = UserName.Create(name);
 
-                if (newUserName == user.Name)
+                if (user.IsNameEqual(newUserName))
                 {
                     return;
                 }
 
                 user.ChangeName(newUserName);
 
-                if (await _userService.Exists(user))
+                if (await _userService.Exists(newUserName))
                 {
                     throw new DuplicateUserNameException(newUserName);
                 }

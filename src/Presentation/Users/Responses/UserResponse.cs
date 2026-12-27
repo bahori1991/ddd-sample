@@ -1,4 +1,4 @@
-using Api.Application.Users.Dto;
+using Api.Domain.Users;
 
 namespace Api.Presentation.Users.Responses;
 

@@ -1,10 +1,10 @@
-using Api.Domain.Shared;
+using Api.Primitives;
 
 namespace Api.Domain.Users
 {
     public sealed class User : Entity<UserId>
     {
-        public UserName Name { get; private set; }
+        private UserName Name = null!;
 
         // EF Core用
         private User() { }
@@ -24,9 +24,20 @@ namespace Api.Domain.Users
 
         public static User Reconstitute(UserId id, UserName name) => new(id, name);
 
+        public bool IsNameEqual(UserName name)
+        {
+            return Name == name;
+        }
+
         public void ChangeName(UserName name)
         {
             Name = name;
+        }
+
+        public void Notify(IUserNotification note)
+        {
+            note.Id(Id);
+            note.Name(Name);
         }
     }
 }

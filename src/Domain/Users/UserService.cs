@@ -4,9 +4,9 @@ namespace Api.Domain.Users
     {
         private readonly IUserRepository _userRepository = userRepository;
 
-        public async Task<bool> Exists(User user)
+        public async Task<bool> Exists(UserName name)
         {
-            var existingUser = await _userRepository.FindByNameAsync(user.Name);
+            var existingUser = await _userRepository.FindByNameAsync(name);
 
             return existingUser is not null;
         }

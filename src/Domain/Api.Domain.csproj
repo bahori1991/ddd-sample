@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="../Primitives/Api.Primitives.csproj" />
+  </ItemGroup>
+
 </Project>

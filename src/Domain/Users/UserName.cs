@@ -1,6 +1,6 @@
 namespace Api.Domain.Users
 {
-    public readonly record struct UserName
+    public sealed record UserName
     {
         public string Value { get; }
 
